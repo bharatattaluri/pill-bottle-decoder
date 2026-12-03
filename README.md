@@ -26,6 +26,13 @@ AWS_PROFILE=<profile> AWS_REGION=us-west-2 ./deploy.sh
 
 Override the model with `MODEL_ID=...`.
 
+## Run locally
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install boto3
+AWS_PROFILE=<profile> AWS_REGION=us-west-2 .venv/bin/python local.py   # http://localhost:8080
+```
+
 ## Responsible use
 
 Not medical advice. Results show a disclaimer, and fields the model is unsure about are flagged "check this".
